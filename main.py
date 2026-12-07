@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Sorry I'm late: I let the elevator door close on a pigeon out of respect, "
-    "and then we had a moment."
+    "Sorry I'm late: I made eye contact with a pigeon on the platform, and out "
+    "of respect I let him board first."
 )
 
 
